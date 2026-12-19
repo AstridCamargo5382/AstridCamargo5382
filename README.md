@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey there, I'm AstridCamargo5382
 
-<!--
-**AstridCamargo5382/AstridCamargo5382** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Powered by coffee and curiosity. Test automation engineer.
 
-Here are some ideas to get you started:
+> Hey all! Chasing good abstractions. Mostly HTML & CSS. ⚡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** Python & PyTorch, C++, Java, Rust & WebAssembly, Perl, Scala
+
+### Languages
+
+- Native Hebrew, fluent Turkish
+
+### Away from the keyboard
+
+- Loves piano and basketball
+- Usually outside when the weather cooperates
+
+### About me
+
+- ⚡ Never far from baking bread
+- 🌱 Learning Croatian and Thai
+
+---
+
+_Stay hungry, stay foolish. — Stewart Brand_
